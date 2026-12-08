@@ -1,0 +1,9 @@
+# generated; real folders are NAME.nosync with a symlink NAME (kept out of iCloud sync)
+*.nosync
+/.venv
+/data
+/logs
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
